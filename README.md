@@ -1,3 +1,3 @@
 # Serial Asynchronous Transmitter
 
-This is an VHDL implementation of an asynchronous serial transmitter as a project for the Programmable Logic Devices cours at INSA Rennes.
+This is a VHDL implementation of an asynchronous serial transmitter as a project for the Programmable Logic Devices course at INSA Rennes.
